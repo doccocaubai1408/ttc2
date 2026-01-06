@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Jan  1 00:39:46 2026
+| Host         : DESKTOP-F89PPRS running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_dht_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_dht_ip_0_0 (xilinx.com:user:dht_ip:1.0 (Rev. 4)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Jan  1 00:32:00 2026
+| Host         : DESKTOP-F89PPRS running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_dht_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_dht_ip_0_0 (xilinx.com:user:dht_ip:1.0) from (Rev. 3) to (Rev. 4)
+
